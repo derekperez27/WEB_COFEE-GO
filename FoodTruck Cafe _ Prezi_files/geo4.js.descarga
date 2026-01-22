@@ -1,0 +1,17 @@
+(function(){
+  window['optimizely'] = window['optimizely'] || [];
+  window['optimizely'].push(['activateGeoDelayedExperiments', {
+    'location':{
+      'city': "LLEIDA",
+      'continent': "EU",
+      'country': "ES",
+      'region': "CT",
+      'dma': ""
+    },
+    'ip':"195.76.92.34"
+  }]);
+})
+
+()
+
+;
